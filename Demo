@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DropScout AI</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: white;
+}
+
+/* GLASS EFFECT */
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  background: linear-gradient(90deg,#ff9900,#ffcc00);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: #ccc;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg,#ff9900,#ffcc00);
+  color: black;
+  padding: 15px 30px;
+  margin-top: 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ANIMATION */
+.fade {
+  animation: fadeIn 1.5s ease;
+}
+@keyframes fadeIn {
+  from {opacity:0; transform:translateY(20px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+/* VIDEO */
+.video {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero h1 {font-size:28px;}
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero container fade">
+  <h1>Find Winning Products with AI 🚀</h1>
+  <p>Stop guessing. Let AI find viral dropshipping products in seconds.</p>
+  
+  <!-- PAYMENT BUTTON (GUMROAD) -->
+  <a href="https://yourgumroadlink.com" class="btn">Buy Now - $9</a>
+</section>
+
+<!-- FEATURES -->
+<section class="container fade">
+  <h2>🔥 Features</h2>
+  <div class="grid">
+    <div class="glass">AI Product Research</div>
+    <div class="glass">Profit Calculator</div>
+    <div class="glass">Demand Score</div>
+    <div class="glass">TikTok Insights</div>
+  </div>
+</section>
+
+<!-- VIDEO SECTION -->
+<section class="container fade">
+  <h2>🎥 Watch Demo</h2>
+  <video class="video" controls>
+    <source src="demo.mp4" type="video/mp4">
+  </video>
+</section>
+
+<!-- RESULTS -->
+<section class="container fade">
+  <div class="glass">
+    <h2>💰 Profit Example</h2>
+    <p>Buy at $8 → Sell at $34 → Profit $22</p>
+  </div>
+</section>
+
+<!-- STRIPE BUTTON (OPTIONAL) -->
+<section class="container fade">
+  <h2>⚡ Instant Access</h2>
+  <a href="https://buy.stripe.com/yourlink" class="btn">Pay with Card</a>
+</section>
+
+<!-- FINAL CTA -->
+<section class="container fade">
+  <h2>🚀 Start Your Dropshipping Journey</h2>
+  <a href="https://yourgumroadlink.com" class="btn">Get Access Now</a>
+</section>
+
+<footer class="container">
+  <p>© 2026 DropScout AI</p>
+</footer>
+
+</body>
+</html>
